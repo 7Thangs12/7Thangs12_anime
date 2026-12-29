@@ -1,0 +1,13 @@
+{
+  "name": "kimetsu-vo-han-thanh-anime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thanh Gươm Diệt Quỷ: Vô Hạn Thành (Phần 3, 4 & Đếm Ngược Tới Bình Minh) — Interactive Web Anime",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
