@@ -388,6 +388,18 @@ body::before {
   color: var(--washi);
 }
 
+.spec-badge {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(220, 168, 80, 0.16);
+  border: 1px solid rgba(220, 168, 80, 0.5);
+  color: var(--gold-soft);
+}
+
 .hud-right-group {
   display: flex;
   align-items: center;
@@ -642,14 +654,22 @@ body::before {
   border-radius: 4px;
 }
 
-.start-anime-btn {
+.opening-cta-row {
   margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.start-anime-btn {
   appearance: none;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 13px 30px;
+  padding: 13px 28px;
   border-radius: var(--radius-sm);
   background: linear-gradient(135deg, #d63138, #8c161c);
   border: 1px solid rgba(243, 210, 142, 0.72);
@@ -660,6 +680,33 @@ body::before {
   letter-spacing: 0.05em;
   box-shadow: 0 12px 32px rgba(201, 42, 49, 0.38);
   transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.download-mp4-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: var(--radius-sm);
+  background: rgba(25, 22, 30, 0.88);
+  border: 1px solid rgba(220, 168, 80, 0.55);
+  color: var(--gold-soft);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.download-mp4-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(220, 168, 80, 0.16);
+  border-color: var(--gold-soft);
+}
+
+a.ctrl-btn {
+  text-decoration: none;
 }
 
 .start-anime-btn:hover {

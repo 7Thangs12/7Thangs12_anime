@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thanh Gươm Diệt Quỷ: Vô Hạn Thành (Phần 3, 4 &amp; Đếm Ngược Tới Bình Minh)</title>
-  <meta name="description" content="Web Anime tương tác Thanh Gươm Diệt Quỷ (Kimetsu no Yaiba): Phần 3 Đại chiến Thượng Huyền Nhất Kokushibo, Phần 4 Vô Hạn Thành sụp đổ &amp; Muzan thức tỉnh, và Hồi kết Đếm ngược tới bình minh." />
+  <title>Thanh Gươm Diệt Quỷ: Vô Hạn Thành 4K · 60FPS (Phần 3, 4 &amp; Đếm Ngược Bình Minh)</title>
+  <meta name="description" content="Web Motion Anime 4K 60FPS Thanh Gươm Diệt Quỷ: Phần 3 Đại chiến Thượng Huyền Nhất Kokushibo, Phần 4 Vô Hạn Thành sụp đổ &amp; Muzan thức tỉnh, và Hồi kết Đếm ngược tới bình minh." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b0a0d' stroke='%23dca850' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f3d28e' font-family='serif' font-size='36' font-weight='bold'%3E%E6%BB%85%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,18 +19,16 @@
         <div class="crest-emblem" aria-hidden="true">滅</div>
         <div class="brand-text">
           <h1>Thanh Gươm Diệt Quỷ · Vô Hạn Thành</h1>
-          <p>Phần 3 (Kokushibo) · Phần 4 (Muzan Thức Tỉnh) · Hồi Kết (Đếm Ngược Tới Bình Minh)</p>
+          <p>4K UHD · 60FPS Sakuga — Phần 3 (Kokushibo) · Phần 4 (Muzan) · Hồi Kết (Bình Minh)</p>
         </div>
       </div>
       <nav id="actNav" class="act-nav" aria-label="Chọn phần phim"></nav>
     </header>
 
-    <!-- Main 16:9 Interactive Anime Cinema Stage -->
-    <main id="stageWrapper" class="cinema-stage-wrapper" aria-label="Màn hình chiếu Web Anime">
+    <!-- Main 16:9 4K 60FPS Sakuga Anime Stage -->
+    <main id="stageWrapper" class="cinema-stage-wrapper" aria-label="Màn hình chiếu Web Anime 4K 60FPS">
       <div class="scene-backdrop-layer">
-        <img id="sceneImgA" class="scene-image" alt="Khung cảnh Anime" />
-        <img id="sceneImgB" class="scene-image" alt="Khung cảnh Anime" />
-        <canvas id="sakugaCanvas"></canvas>
+        <canvas id="sakugaCanvas" class="active"></canvas>
       </div>
 
       <canvas id="vfxCanvas"></canvas>
@@ -42,6 +40,7 @@
         <div class="scene-badge">
           <span id="hudEpTag" class="ep-tag">Phần 3 · Cảnh 1</span>
           <span id="hudSceneTitle" class="scene-title-hud">Lâu Đài Vô Hạn &amp; Sát Khí Tuyệt Đối</span>
+          <span id="hudSpecBadge" class="spec-badge">4K UHD · 60 FPS</span>
         </div>
 
         <div class="hud-right-group">
@@ -81,21 +80,28 @@
 
       <!-- Initial Opening Curtain -->
       <div id="openingCurtain" class="opening-curtain">
-        <div class="opening-series-label">Kimetsu no Yaiba · Web Anime Điện Ảnh</div>
+        <div class="opening-series-label">Kimetsu no Yaiba · Motion Anime 4K · 60FPS</div>
         <div class="opening-main-title">Vô Hạn Thành &amp; Đếm Ngược Tới Bình Minh</div>
         <p class="opening-subtitle">
-          Trải nghiệm trọn vẹn 15 phân cảnh điện ảnh từ trận đại chiến Thượng Huyền Nhất Kokushibo,
-          sự sụp đổ của Vô Hạn Thành cho tới khoảnh khắc ánh dương thiêu rụi Quỷ Vương Kibutsuji Muzan.
+          15 phân cảnh siêu nét chuẩn 4K (3840×2160) tốc độ 60 khung hình/giây với cắt cảnh điện ảnh,
+          Impact Frames kiểu ufotable, Speedlines, quang sai kiếm chém và âm thanh Nhật Bản.
         </p>
         <div class="opening-acts-preview">
-          <span class="opening-act-chip">Phần 3 · Đại Chiến Kokushibo</span>
-          <span class="opening-act-chip">Phần 4 · Muzan Thức Tỉnh &amp; Sụp Đổ</span>
-          <span class="opening-act-chip">Hồi Kết · Thức Thứ 13 &amp; Bình Minh</span>
+          <span class="opening-act-chip">4K UHD · 60FPS</span>
+          <span class="opening-act-chip">Phần 3 · Kokushibo</span>
+          <span class="opening-act-chip">Phần 4 · Muzan Thức Tỉnh</span>
+          <span class="opening-act-chip">Hồi Kết · Bình Minh</span>
         </div>
-        <button id="startAnimeBtn" type="button" class="start-anime-btn">
-          <span>▶</span>
-          <span>Bắt Đầu Xem Anime</span>
-        </button>
+        <div class="opening-cta-row">
+          <button id="startAnimeBtn" type="button" class="start-anime-btn">
+            <span>▶</span>
+            <span>Bắt Đầu Xem Anime 4K</span>
+          </button>
+          <a href="assets/video/kimetsu_vo_han_thanh_4k_60fps.mp4" download class="download-mp4-btn">
+            <span>⬇</span>
+            <span>Tải Video MP4 4K · 60FPS</span>
+          </a>
+        </div>
       </div>
 
       <!-- Vietnamese Cinema Subtitle Dialogue Box -->
@@ -107,14 +113,14 @@
               <span id="speakerName" class="speaker-name">Người Dẫn Chuyện</span>
               <span id="speakerRole" class="speaker-role">Vô Hạn Thành</span>
             </div>
-            <span id="beatCounter" class="beat-counter">Cảnh 1/15 · Thoại 1/3</span>
+            <span id="beatCounter" class="beat-counter">Cảnh 1/15 · Cut 1/3</span>
           </div>
-          <div id="subtitleText" class="subtitle-text">Nhấn «Bắt Đầu Xem Anime» để khởi chiếu với nhạc nền Nhật Bản và hiệu ứng Hơi Thở...</div>
+          <div id="subtitleText" class="subtitle-text">Nhấn «Bắt Đầu Xem Anime 4K» để khởi chiếu ở chuẩn 3840×2160 · 60FPS...</div>
           <div class="beat-progress-track">
             <div id="beatProgressFill" class="beat-progress-fill"></div>
           </div>
           <div class="subtitle-hint">
-            <span>Nhấn vào khung thoại hoặc phím → để chuyển thoại · Phím E để tung chiêu Hơi Thở</span>
+            <span>Nhấn khung thoại / phím → chuyển cut · Phím E tung chiêu Impact Frame</span>
             <span>Space: Phát / Tạm dừng</span>
           </div>
         </div>
@@ -135,8 +141,10 @@
       </div>
 
       <div class="transport-group">
+        <button id="qualityBtn" type="button" class="ctrl-btn toggle-on" title="Chuyển độ phân giải render 4K / 1080p">🎬 4K UHD · 60fps</button>
         <button id="muteBtn" type="button" class="ctrl-btn toggle-on" title="Phím M">🔊 Nhạc &amp; SFX</button>
         <button id="voiceBtn" type="button" class="ctrl-btn" title="Đọc phụ đề tiếng Việt">🎙️ Giọng đọc: Tắt</button>
+        <a href="assets/video/kimetsu_vo_han_thanh_4k_60fps.mp4" download class="ctrl-btn" title="Tải file phim MP4 4K 60fps">⬇ MP4 4K</a>
         <button id="fullscreenBtn" type="button" class="ctrl-btn" title="Phím F">⛶ Toàn màn hình</button>
       </div>
     </section>
@@ -144,7 +152,7 @@
     <!-- Interactive Storyboard Strip -->
     <section class="storyboard-panel" aria-label="Danh sách phân cảnh">
       <div class="storyboard-header">
-        <h2>Bảng Phân Cảnh (15 Cảnh · Phần 3 → Hồi Kết)</h2>
+        <h2>Bảng Phân Cảnh 4K (15 Cảnh · Phần 3 → Hồi Kết)</h2>
         <span>Chọn bất kỳ phân cảnh nào để xem ngay</span>
       </div>
       <div id="storyboardStrip" class="storyboard-strip"></div>
